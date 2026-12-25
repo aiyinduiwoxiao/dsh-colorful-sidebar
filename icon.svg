@@ -1,0 +1,16 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="dsh-colorful-sidebar-frame" x1="7" y1="8" x2="29" y2="28" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#67C7FE"/>
+      <stop offset="1" stop-color="#3F77D8"/>
+    </linearGradient>
+  </defs>
+  <rect x="5.25" y="6.75" width="25.5" height="22.5" rx="4.25" stroke="url(#dsh-colorful-sidebar-frame)" stroke-width="2.2"/>
+  <path d="M14.2 8.5v19" stroke="#9DBBE8" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="9.9" cy="12.4" r="2" fill="#35B37E"/>
+  <circle cx="9.9" cy="18" r="2" fill="#E8A23A"/>
+  <circle cx="9.9" cy="23.6" r="2" fill="#3F7FE0"/>
+  <rect x="17.5" y="11.2" width="9.9" height="2.4" rx="1.2" fill="#35B37E"/>
+  <rect x="17.5" y="16.8" width="8.2" height="2.4" rx="1.2" fill="#E8A23A"/>
+  <rect x="17.5" y="22.4" width="9" height="2.4" rx="1.2" fill="#3F7FE0"/>
+</svg>

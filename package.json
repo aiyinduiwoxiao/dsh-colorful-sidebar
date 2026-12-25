@@ -1,0 +1,54 @@
+{
+  "name": "dsh-colorful-sidebar",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Colorful sidebar for DeepSeek Harness Web: activity-colored session dots, selectable workspace title colors, and colored workspace group separators.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aiyinduiwoxiao/dsh-colorful-sidebar.git"
+  },
+  "homepage": "https://github.com/aiyinduiwoxiao/dsh-colorful-sidebar",
+  "bugs": {
+    "url": "https://github.com/aiyinduiwoxiao/dsh-colorful-sidebar/issues"
+  },
+  "author": "刘俊彦（字镇朴）",
+  "license": "AGPL-3.0-or-later",
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-api-session-controller",
+        "@deepseek-ai/dsh-api-workspace-controller",
+        "@deepseek-ai/dsh-client-ui-context-menu",
+        "@deepseek-ai/dsh-client-ui-workspace",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-locale"
+      ]
+    }
+  }
+}

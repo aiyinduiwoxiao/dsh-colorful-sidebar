@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Colorful sidebar",
+    "description": "Adds colorful markers to the default sidebar: session rows show a dot colored by last activity, and separators divide workspaces, using a workspace's color when one is set. Set, customize, or clear a workspace title's color from its context menu or ellipsis menu under “Workspace color”. Colors are stored only in this browser."
+  }
+}

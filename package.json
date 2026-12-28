@@ -15,7 +15,7 @@
   "author": "刘俊彦（字镇朴）",
   "license": "AGPL-3.0-or-later",
   "engines": {
-    "dsh": "^0.3.0-rc.4"
+    "dsh": "^0.4.0-rc.1"
   },
   "exports": {
     ".": "./index.js",
